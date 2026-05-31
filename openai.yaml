@@ -1,0 +1,4 @@
+interface:
+  display_name: "Course Paper Skill"
+  short_description: "Stateful course paper writing system with paradigm routing, evidence grounding, placeholder mechanism, and iterative review-rollback loop"
+  default_prompt: "使用 course-paper-skill，先读取课程要求和已有材料建立任务画像，再根据论文范式和材料边界组织子 Agent 生成论文方案或正文。输出默认以 markdown 或 LaTeX 格式交付，引用格式默认为 GB/T 7714。除非我指定其他身份信息，默认作者行为 <单位> <姓名> <学号>。"
